@@ -5,15 +5,11 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h2>My Todo List</h2>
-    <div class="input-row">
-      <input type="text" id="taskInput" placeholder="New task...">
-      <button onclick="addTask()">Add</button>
-    </div>
-    <ul id="taskList"></ul>
-    <button onclick="logout()" style="margin-top:15px;width:100%;">Logout</button>
-  </div>
+  <h1>Todo App</h1>
+  <input type="text" id="taskInput" placeholder="New task">
+  <button onclick="addTask()">Add</button>
+  <button onclick="logout()">Logout</button>
+  <ul id="taskList"></ul>
 
   <script src="script.js"></script>
 </body>

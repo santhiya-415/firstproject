@@ -1,6 +1,5 @@
-const API = "http://YOUR_EC2_PUBLIC_IP:400/api"; // use your EC2 public IP
+const API = "http://ec2-13-233-97-52.ap-south-1.compute.amazonaws.com:400/api";
 let token = localStorage.getItem("token");
-
 // -------- AUTH --------
 async function register() {
   const username = document.getElementById("username").value;
